@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="weight">Weight:</string>
+    <string name="height">Height:</string>
+    <string name="bmi">BMI:</string>
+    <string name="weight_hint">Weight in pound</string>
+    <string name="height_hint">Height in inches</string>
+    <string name="zeros">0.0</string>
+    <string name="calculate">Calculate</string>
+    <string name="clear">Clear</string>
+    <string name="calculate_long_click">"BMI calculate button."</string>
+    <string name="easter_egg">You\'ve found an easter egg!</string>
+    <string name="weight_error">"Weight field must be informed."</string>
+    <string name="height_error">"Height field must be informed."</string>
+</resources>

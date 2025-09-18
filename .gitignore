@@ -1,0 +1,52 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+*.iml
+.idea/
+*.hprof
+
+# Kotlin
+*.kotlin_module
+
+# Android
+captures/
+output.json
+
+# Signing keys
+*.jks
+*.keystore
+
+# Generated files
+bin/
+gen/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.log
+
+# Android Studio specific
+*.ipr
+*.iws
+.DS_Store
+
+# Mac OS
+*.DS_Store
+
+# NDK
+obj/
+*.so
+
+# Crashlytics / Fabric
+crashlytics-build.properties
+
+# Firebase
+google-services.json
+
+# Jetpack Compose previews
+*.png
